@@ -1,0 +1,18 @@
+# 编译输出与运行数据
+out/
+data/
+*.class
+*.dat
+
+# 个人课设报告与提交压缩包（避免个人信息上传至公开仓库）
+submit/
+report/
+tools/
+
+# IDE 与系统文件
+.idea/
+.vscode/
+*.iml
+__pycache__/
+.DS_Store
+Thumbs.db
